@@ -1,1 +1,1 @@
-Welcome to the projA wiki!
+Team1 ProjectA
